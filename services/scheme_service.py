@@ -356,14 +356,14 @@ def evaluate_eligibility(scheme: dict, profile: dict) -> dict:
 
     # Determine honest status (NEVER "confirmed" or "guaranteed")
     if mismatch_reasons:
-    status = "unlikely_match"
+        status = "unlikely_match"
 
     elif pending_checks:
         status = "more_info_needed"
-    
+
     elif score >= 5 and len(matched_reasons) >= 2:
         status = "potential_match"
-    
+
     else:
         status = "more_info_needed"
 
