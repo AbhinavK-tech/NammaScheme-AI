@@ -189,6 +189,9 @@ def _call_gemini_grounded(user_query: str, lang: str, retrieved: list[dict], mis
                 "official_url": s["application_url"],
                 "verified_date": s["verified_date"],
                 "tentative_match_status": item["evaluation"]["status"],
+                "matched_reasons": item["evaluation"]["matched_reasons"],
+                "pending_checks": item["evaluation"]["pending_checks"],
+                "mismatch_reasons": item["evaluation"]["mismatch_reasons"],
             }
         )
 
@@ -198,7 +201,10 @@ def _call_gemini_grounded(user_query: str, lang: str, retrieved: list[dict], mis
         "STRICT RULES:\n"
         "1. Answer ONLY using the VERIFIED SCHEMES JSON provided below.\n"
         "2. NEVER invent scheme names, benefit amounts, eligibility rules, deadlines, or URLs.\n"
-        "3. NEVER claim guaranteed or confirmed eligibility. Use cautious phrases like 'potentially eligible' or 'may match'.\n"
+        "3. The Python eligibility status is authoritative. "
+            "Never upgrade more_info_needed to potential_match. "
+            "Never override unlikely_match. "
+            "Explain pending checks before suggesting eligibility.\n"
         "4. Include official portal URLs from the JSON.\n"
         "5. If the requested scheme is not in the JSON, clearly state it is not in the current database.\n"
         "6. NEVER ask the user for Aadhaar numbers, bank account numbers, or OTPs.\n"
