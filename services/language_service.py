@@ -44,7 +44,7 @@ TANGLISH_KEYWORDS = {
 
 HINGLISH_KEYWORDS = {
     "mujhe", "mera", "mere", "meri", "kya", "yojana", "yojna", "sarkari",
-    "chahiye", "milega", "milegi", "kisan", "kheti", "chhatra", "chhatravritti",
+    "chahiye", "milega", "milegi", "kheti", "chhatra", "chhatravritti",
     "mahila", "beti", "ghar", "makaan", "kaam", "rojgar", "karz", "bima",
     "swasthya", "aspatal", "madad", "batao", "bataiye", "paise", "paisa",
     "vyapar", "dukaan", "padhai",
