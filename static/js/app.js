@@ -176,6 +176,74 @@
     return TXT.statusUnlikely || "Unlikely Match";
   }
 
+  function renderAssistantText(container, rawText) {
+    const text = String(rawText || "")
+      .replace(/\\&amp;/g, "&")
+      .replace(/&amp;/g, "&");
+
+    const tokenPattern =
+      /\[([^\]]+)\]\((https?:\/\/[^\s)]+|\/[^)\s]*)\)|\*\*([^*]+)\*\*|\*([^*]+)\*/g;
+
+    function appendPlainText(value) {
+      const parts = value.split("\n");
+
+      parts.forEach(function (part, index) {
+        if (index > 0) {
+          container.appendChild(document.createElement("br"));
+        }
+
+        container.appendChild(document.createTextNode(part));
+      });
+    }
+
+    let lastIndex = 0;
+    let match;
+
+    while ((match = tokenPattern.exec(text)) !== null) {
+      appendPlainText(text.slice(lastIndex, match.index));
+
+      if (match[1] !== undefined) {
+        const link = document.createElement("a");
+
+        try {
+          const url = new URL(match[2], window.location.origin);
+
+          if (
+            url.protocol === "https:" ||
+            (url.origin === window.location.origin &&
+              match[2].startsWith("/"))
+          ) {
+            link.href = url.href;
+            link.textContent = match[1];
+            link.rel = "noopener noreferrer";
+
+            if (url.origin !== window.location.origin) {
+              link.target = "_blank";
+            }
+
+            container.appendChild(link);
+          } else {
+            appendPlainText(match[0]);
+          }
+        } catch (_e) {
+          appendPlainText(match[0]);
+        }
+      } else if (match[3] !== undefined) {
+        const strong = document.createElement("strong");
+        strong.textContent = match[3];
+        container.appendChild(strong);
+      } else if (match[4] !== undefined) {
+        const italic = document.createElement("em");
+        italic.textContent = match[4];
+        container.appendChild(italic);
+      }
+
+      lastIndex = tokenPattern.lastIndex;
+    }
+
+    appendPlainText(text.slice(lastIndex));
+  }
+
   function appendBubble(role, text, options) {
     if (!chatMessages) return null;
     const opts = options || {};
@@ -189,7 +257,7 @@
 
     const body = document.createElement("div");
     body.className = "bubble-text";
-    body.textContent = text;
+    renderAssistantText(body, text);
     bubble.appendChild(body);
 
     // Attach grounded scheme mini-cards
