@@ -1,0 +1,91 @@
+{% extends "base.html" %}
+{% block title %}{{ t.elig_title }} – {{ t.app_name }}{% endblock %}
+
+{% block content %}
+<!-- Screen 3: Simple Eligibility Questionnaire -->
+<section class="form-card mx-auto">
+  <h1 class="page-title mb-1">{{ t.elig_title }}</h1>
+  <p class="text-muted mb-3">{{ t.elig_subtitle }}</p>
+
+  <form action="{{ url_for('results_page') }}" method="get" class="row g-3">
+    <input type="hidden" name="lang" value="{{ lang }}">
+
+    <div class="col-12 col-sm-6">
+      <label for="age_range" class="form-label fw-semibold">{{ t.field_age }}</label>
+      <select id="age_range" name="age_range" class="form-select form-select-lg">
+        <option value="">{{ t.any_option }}</option>
+        <option value="under_10" {% if profile.age_range == 'under_10' %}selected{% endif %}>Under 10 (Girl Child)</option>
+        <option value="10_17" {% if profile.age_range == '10_17' %}selected{% endif %}>10 – 17</option>
+        <option value="18_25" {% if profile.age_range == '18_25' %}selected{% endif %}>18 – 25</option>
+        <option value="26_40" {% if profile.age_range == '26_40' %}selected{% endif %}>26 – 40</option>
+        <option value="41_60" {% if profile.age_range == '41_60' %}selected{% endif %}>41 – 60</option>
+        <option value="above_60" {% if profile.age_range == 'above_60' %}selected{% endif %}>Above 60</option>
+      </select>
+    </div>
+
+    <div class="col-12 col-sm-6">
+      <label for="state" class="form-label fw-semibold">{{ t.field_state }}</label>
+      <select id="state" name="state" class="form-select form-select-lg">
+        <option value="">{{ t.any_option }}</option>
+        {% for st in states %}
+          <option value="{{ st }}" {% if profile.state == st %}selected{% endif %}>{{ st }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="col-12 col-sm-6">
+      <label for="occupation" class="form-label fw-semibold">{{ t.field_occupation }}</label>
+      <select id="occupation" name="occupation" class="form-select form-select-lg">
+        <option value="">{{ t.any_option }}</option>
+        {% for code, label in occupations %}
+          <option value="{{ code }}" {% if profile.occupation == code %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="col-12 col-sm-6">
+      <label for="gender" class="form-label fw-semibold">{{ t.field_gender }}</label>
+      <select id="gender" name="gender" class="form-select form-select-lg">
+        <option value="">{{ t.any_option }}</option>
+        <option value="female" {% if profile.gender == 'female' %}selected{% endif %}>Female</option>
+        <option value="male" {% if profile.gender == 'male' %}selected{% endif %}>Male</option>
+        <option value="other" {% if profile.gender == 'other' %}selected{% endif %}>Other / Prefer not to say</option>
+      </select>
+    </div>
+
+    <div class="col-12 col-sm-6">
+      <label for="income_range" class="form-label fw-semibold">{{ t.field_income }}</label>
+      <select id="income_range" name="income_range" class="form-select form-select-lg">
+        <option value="">{{ t.any_option }}</option>
+        <option value="below_100k" {% if profile.income_range == 'below_100k' %}selected{% endif %}>Below ₹1,00,000 / year</option>
+        <option value="100k_250k" {% if profile.income_range == '100k_250k' %}selected{% endif %}>₹1,00,000 – ₹2,50,000 / year</option>
+        <option value="250k_500k" {% if profile.income_range == '250k_500k' %}selected{% endif %}>₹2,50,000 – ₹5,00,000 / year</option>
+        <option value="above_500k" {% if profile.income_range == 'above_500k' %}selected{% endif %}>Above ₹5,00,000 / year</option>
+      </select>
+    </div>
+
+    <div class="col-12 col-sm-6">
+      <label for="is_rural" class="form-label fw-semibold">{{ t.field_rural }}</label>
+      <select id="is_rural" name="is_rural" class="form-select form-select-lg">
+        <option value="">{{ t.any_option }}</option>
+        <option value="yes" {% if profile.is_rural == 'yes' %}selected{% endif %}>Yes (Rural / Village)</option>
+        <option value="no" {% if profile.is_rural == 'no' %}selected{% endif %}>No (Town / City)</option>
+      </select>
+    </div>
+
+    <div class="col-12 mt-3">
+      <div class="alert alert-light border small mb-3">
+        <strong>🛡</strong> {{ t.privacy_notice }}
+      </div>
+      <div class="d-flex gap-2 flex-wrap">
+        <button type="submit" class="btn btn-primary btn-lg flex-fill">
+          {{ t.submit_elig }}
+        </button>
+        <a href="{{ url_for('home', lang=lang) }}" class="btn btn-outline-secondary btn-lg">
+          {{ t.back_home }}
+        </a>
+      </div>
+    </div>
+  </form>
+</section>
+{% endblock %}

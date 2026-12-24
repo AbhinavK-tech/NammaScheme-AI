@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+{% block title %}{% if scheme %}{{ scheme.display_name }} – {{ t.app_name }}{% else %}{{ t.app_name }}{% endif %}{% endblock %}
+
+{% block content %}
+<!-- Screen 5: Scheme Details & Interactive Document Checklist -->
+{% if not scheme %}
+  <div class="empty-state text-center p-4">
+    <h1 class="h4 mb-2">Scheme not found</h1>
+    <p class="text-muted mb-3">Please return to the home page to browse available schemes.</p>
+    <a href="{{ url_for('home', lang=lang) }}" class="btn btn-primary">{{ t.back_home }}</a>
+  </div>
+{% else %}
+  <nav class="mb-3" aria-label="Breadcrumb">
+    <a href="{{ url_for('home', lang=lang) }}" class="small text-decoration-none">← {{ t.back_home }}</a>
+  </nav>
+
+  <article class="detail-card">
+    <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+      <div class="d-flex gap-2 flex-wrap">
+        <span class="cat-badge">{{ scheme.category|capitalize }}</span>
+        <span class="state-badge">{{ scheme.state }}</span>
+      </div>
+      <small class="text-muted">{{ t.last_verified }}: {{ scheme.verified_date }}</small>
+    </div>
+
+    <h1 class="page-title mb-1">{{ scheme.display_name }}</h1>
+    <p class="text-muted small mb-3">{{ scheme.department }}</p>
+
+    {% if scheme.is_demo_sample %}
+      <div class="alert alert-warning small">Demonstration sample record — please verify on official portals.</div>
+    {% endif %}
+
+    <!-- Read Aloud Button for Accessibility -->
+    <div class="d-flex gap-2 flex-wrap mb-3">
+      <button type="button" class="btn btn-outline-primary btn-sm speak-summary-btn"
+              data-speak-text="{{ scheme.display_name }}. {{ scheme.display_benefits }}. {{ scheme.eligibility.summary }}">
+        🔊 {{ t.listen_btn }}
+      </button>
+      <a href="{{ scheme.application_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">
+        {{ t.official_portal }} ↗
+      </a>
+    </div>
+
+    <!-- Benefits -->
+    <section class="detail-section">
+      <h2 class="section-heading">{{ t.benefits_heading }}</h2>
+      <p class="fs-6 mb-1 fw-semibold text-dark">{{ scheme.display_benefits }}</p>
+      <p class="small text-muted mb-0">{{ scheme.benefits }}</p>
+    </section>
+
+    <!-- Eligibility -->
+    <section class="detail-section">
+      <h2 class="section-heading">{{ t.elig_heading }}</h2>
+      <p class="mb-2">{{ scheme.eligibility.summary }}</p>
+      <p class="small text-muted mb-0"><strong>Target group:</strong> {{ scheme.target_beneficiaries }}</p>
+      <div class="alert alert-light border small mt-2 mb-0">
+        {{ t.results_subtitle }}
+      </div>
+    </section>
+
+    <!-- Interactive Document Checklist (saved locally on device only) -->
+    <section class="detail-section" data-checklist-scheme="{{ scheme.scheme_id }}">
+      <h2 class="section-heading">{{ t.docs_heading }}</h2>
+      <p class="small text-muted mb-2">{{ t.checklist_tip }}</p>
+      <ul class="checklist list-unstyled mb-3">
+        {% for doc in scheme.required_documents %}
+          <li class="checklist-item">
+            <label class="d-flex align-items-start gap-2 w-100">
+              <input type="checkbox" class="form-check-input mt-1 doc-check" data-doc-key="{{ scheme.scheme_id }}:req:{{ loop.index0 }}">
+              <span>{{ doc }}</span>
+            </label>
+          </li>
+        {% endfor %}
+      </ul>
+
+      {% if scheme.additional_documents %}
+        <h3 class="h6 fw-bold mb-2">{{ t.extra_docs_heading }}</h3>
+        <ul class="checklist list-unstyled mb-0">
+          {% for doc in scheme.additional_documents %}
+            <li class="checklist-item">
+              <label class="d-flex align-items-start gap-2 w-100">
+                <input type="checkbox" class="form-check-input mt-1 doc-check" data-doc-key="{{ scheme.scheme_id }}:ext:{{ loop.index0 }}">
+                <span>{{ doc }}</span>
+              </label>
+            </li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </section>
+
+    <!-- Step-by-Step Application Procedure -->
+    <section class="detail-section">
+      <h2 class="section-heading">{{ t.apply_steps_heading }}</h2>
+      <ol class="ps-3 mb-0">
+        {% for step in scheme.application_process %}
+          <li class="mb-2">{{ step }}</li>
+        {% endfor %}
+      </ol>
+    </section>
+
+    <!-- Official References -->
+    <section class="detail-section border-bottom-0 pb-0">
+      <h2 class="section-heading">{{ t.source_heading }}</h2>
+      <div class="d-flex flex-column gap-2 small">
+        <div>
+          <strong>Application URL:</strong>
+          <a href="{{ scheme.application_url }}" target="_blank" rel="noopener noreferrer" class="text-break">{{ scheme.application_url }} ↗</a>
+        </div>
+        <div>
+          <strong>Official source:</strong>
+          <a href="{{ scheme.source_url }}" target="_blank" rel="noopener noreferrer" class="text-break">{{ scheme.source_url }} ↗</a>
+        </div>
+        <div class="text-muted"><strong>{{ t.last_verified }}:</strong> {{ scheme.verified_date }}</div>
+      </div>
+    </section>
+  </article>
+
+  <div class="d-flex gap-2 flex-wrap mt-3">
+    <a href="{{ url_for('chat_page', lang=lang, q='What documents are needed for ' + scheme.scheme_name + '?') }}" class="btn btn-primary">
+      💬 {{ t.ask_ai_btn }}
+    </a>
+    <a href="{{ url_for('eligibility_page', lang=lang) }}" class="btn btn-outline-primary">
+      ✓ {{ t.check_elig_btn }}
+    </a>
+  </div>
+{% endif %}
+{% endblock %}

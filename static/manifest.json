@@ -1,0 +1,11 @@
+{
+  "name": "NammaScheme AI",
+  "short_name": "NammaScheme",
+  "description": "Multilingual Government Scheme Discovery Assistant for Bharat",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f9",
+  "theme_color": "#0b4f6c",
+  "lang": "en-IN",
+  "icons": []
+}

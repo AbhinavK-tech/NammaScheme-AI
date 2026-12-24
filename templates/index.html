@@ -1,0 +1,111 @@
+{% extends "base.html" %}
+{% block title %}{{ t.app_name }} – {{ t.tagline }}{% endblock %}
+
+{% block content %}
+<!-- Screen 1: Home Page -->
+<section class="hero-card mb-4">
+  <h1 class="hero-title mb-2">{{ t.hero_title }}</h1>
+  <p class="hero-subtitle mb-3">{{ t.hero_subtitle }}</p>
+
+  <!-- Simple Search Form -->
+  <form action="{{ url_for('home') }}" method="get" class="search-form d-flex gap-2 flex-column flex-sm-row mb-3" role="search">
+    <input type="hidden" name="lang" value="{{ lang }}">
+    <input
+      type="search"
+      name="q"
+      value="{{ query }}"
+      class="form-control form-control-lg"
+      placeholder="{{ t.search_placeholder }}"
+      aria-label="{{ t.search_placeholder }}"
+      maxlength="120">
+    <button type="submit" class="btn btn-amber btn-lg px-4 text-nowrap">{{ t.search_btn }}</button>
+  </form>
+
+  <!-- Primary Action Buttons (large touch targets for mobile) -->
+  <div class="d-flex gap-2 flex-wrap">
+    <a href="{{ url_for('chat_page', lang=lang) }}" class="btn btn-primary btn-lg flex-fill">
+      🎤 {{ t.ask_ai_btn }}
+    </a>
+    <a href="{{ url_for('eligibility_page', lang=lang) }}" class="btn btn-outline-light btn-lg flex-fill">
+      ✓ {{ t.check_elig_btn }}
+    </a>
+  </div>
+</section>
+
+<!-- Quick Category Pills -->
+<section class="mb-4" aria-label="{{ t.browse_categories }}">
+  <h2 class="section-heading mb-2">{{ t.browse_categories }}</h2>
+  <div class="category-scroll d-flex gap-2 flex-wrap">
+    {% set cat_labels = {
+      'all': t.cat_all,
+      'farmers': t.cat_farmers,
+      'students': t.cat_students,
+      'women': t.cat_women,
+      'health': t.cat_health,
+      'housing': t.cat_housing,
+      'business': t.cat_business,
+      'employment': t.cat_employment
+    } %}
+    {% for cat in categories %}
+      <a href="{{ url_for('home', lang=lang, category=cat, q=query or None) }}"
+         class="cat-chip {% if selected_category == cat %}active{% endif %}">
+        {{ cat_labels.get(cat, cat|capitalize) }}
+      </a>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- Offline Fallback Container (populated by JS if offline & network fails) -->
+<div id="cachedSchemeNotice" class="alert alert-warning small d-none mb-3" role="status"></div>
+
+<!-- Scheme Cards List -->
+<section>
+  <div class="d-flex justify-content-between align-items-center mb-2 flex-wrap gap-2">
+    <h2 class="section-heading mb-0">{{ t.featured_schemes }} ({{ schemes|length }})</h2>
+    <span class="badge text-bg-light border">{{ t.last_verified }}: 2026-12-24</span>
+  </div>
+
+  {% if schemes %}
+    <div id="schemeGrid" class="row g-3">
+      {% for s in schemes %}
+        <div class="col-12 col-md-6">
+          <article class="scheme-card h-100 d-flex flex-column">
+            <div class="d-flex justify-content-between align-items-start gap-2 mb-2">
+              <span class="cat-badge">{{ cat_labels.get(s.category, s.category|capitalize) }}</span>
+              <span class="state-badge">{{ s.state }}</span>
+            </div>
+            <h3 class="scheme-title mb-2">{{ s.display_name }}</h3>
+            <p class="scheme-benefit mb-3">{{ s.display_benefits }}</p>
+            <div class="mt-auto d-flex flex-wrap gap-2 align-items-center justify-content-between">
+              <a href="{{ url_for('scheme_detail', scheme_id=s.scheme_id, lang=lang) }}" class="btn btn-primary btn-sm">
+                {{ t.view_details }}
+              </a>
+              <a href="{{ s.application_url }}" target="_blank" rel="noopener noreferrer" class="small fw-semibold portal-link">
+                {{ t.official_portal }} ↗
+              </a>
+            </div>
+          </article>
+        </div>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="empty-state text-center p-4">
+      <p class="mb-3">{{ t.no_results }}</p>
+      <a href="{{ url_for('chat_page', lang=lang, q=query) }}" class="btn btn-primary">{{ t.ask_ai_btn }}</a>
+      <a href="{{ url_for('home', lang=lang) }}" class="btn btn-outline-secondary ms-2">{{ t.cat_all }}</a>
+    </div>
+  {% endif %}
+</section>
+
+<!-- Quick AI Question Suggestions -->
+<section class="mt-4 pt-3 border-top">
+  <h2 class="section-heading mb-2">{{ t.quick_prompts }}</h2>
+  <div class="d-flex flex-wrap gap-2">
+    {% for prompt in quick_prompts %}
+      <a href="{{ url_for('chat_page', lang=lang, q=prompt) }}" class="prompt-chip">
+        “{{ prompt }}”
+      </a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

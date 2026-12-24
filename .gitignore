@@ -1,0 +1,20 @@
+# Environment variables & secrets
+.env
+
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Local SQLite database (auto-generated from data/schemes.json on startup)
+data/*.db
+*.sqlite3
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

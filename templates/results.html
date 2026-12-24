@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block title %}{{ t.results_title }} – {{ t.app_name }}{% endblock %}
+
+{% block content %}
+<!-- Screen 4: Potential Scheme Results -->
+<section class="mb-3">
+  <div class="d-flex justify-content-between align-items-start flex-wrap gap-2 mb-2">
+    <div>
+      <h1 class="page-title mb-1">{{ t.results_title }} ({{ matches|length }})</h1>
+      <p class="text-muted mb-0">{{ t.results_subtitle }}</p>
+    </div>
+    <a href="{{ url_for('eligibility_page', lang=lang) }}" class="btn btn-outline-primary btn-sm">
+      ✎ {{ t.edit_answers }}
+    </a>
+  </div>
+
+  <!-- Summary of user-provided non-sensitive filters -->
+  {% if profile.state or profile.occupation or profile.gender or profile.income_range or profile.age_range or profile.is_rural %}
+    <div class="d-flex flex-wrap gap-2 mb-3">
+      {% if profile.state %}<span class="filter-tag">{{ profile.state }}</span>{% endif %}
+      {% if profile.occupation %}<span class="filter-tag">{{ profile.occupation|replace('_', ' ')|capitalize }}</span>{% endif %}
+      {% if profile.gender %}<span class="filter-tag">{{ profile.gender|capitalize }}</span>{% endif %}
+      {% if profile.age_range %}<span class="filter-tag">Age: {{ profile.age_range|replace('_', '–') }}</span>{% endif %}
+      {% if profile.income_range %}<span class="filter-tag">Income: {{ profile.income_range|replace('_', ' ') }}</span>{% endif %}
+      {% if profile.is_rural == 'yes' %}<span class="filter-tag">Rural</span>{% endif %}
+    </div>
+  {% endif %}
+</section>
+
+{% if matches %}
+  <div class="row g-3">
+    {% for item in matches %}
+      {% set s = item.scheme %}
+      <div class="col-12">
+        <article class="scheme-card">
+          <div class="d-flex justify-content-between align-items-start gap-2 flex-wrap mb-2">
+            <div>
+              <span class="status-badge {{ item.status }}">
+                {% if item.status == 'potential_match' %}✓ {{ t.status_potential }}
+                {% elif item.status == 'more_info_needed' %}? {{ t.status_more_info }}
+                {% else %}! {{ t.status_unlikely }}{% endif %}
+              </span>
+              <span class="state-badge ms-1">{{ s.state }}</span>
+            </div>
+            <small class="text-muted">{{ t.last_verified }}: {{ s.verified_date }}</small>
+          </div>
+
+          <h2 class="scheme-title mb-2">{{ s.display_name }}</h2>
+          <p class="scheme-benefit mb-2">{{ s.display_benefits }}</p>
+
+          {% if item.matched_reasons %}
+            <div class="small mb-2">
+              <strong>{{ t.status_note }}</strong>
+              {{ item.matched_reasons|join(' • ') }}
+            </div>
+          {% endif %}
+
+          {% if item.pending_checks %}
+            <div class="pending-box small mb-3">
+              <strong>{{ t.pending_checks }}</strong>
+              <ul class="mb-0 mt-1 ps-3">
+                {% for chk in item.pending_checks %}
+                  <li>{{ chk }}</li>
+                {% endfor %}
+              </ul>
+            </div>
+          {% endif %}
+
+          <div class="d-flex flex-wrap gap-2 align-items-center">
+            <a href="{{ url_for('scheme_detail', scheme_id=s.scheme_id, lang=lang) }}" class="btn btn-primary btn-sm">
+              {{ t.view_details }}
+            </a>
+            <a href="{{ s.application_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-sm">
+              {{ t.official_portal }} ↗
+            </a>
+          </div>
+        </article>
+      </div>
+    {% endfor %}
+  </div>
+{% else %}
+  <div class="empty-state text-center p-4">
+    <p class="mb-3">{{ t.no_results }}</p>
+    <a href="{{ url_for('eligibility_page', lang=lang) }}" class="btn btn-primary">{{ t.edit_answers }}</a>
+    <a href="{{ url_for('chat_page', lang=lang) }}" class="btn btn-outline-primary ms-2">{{ t.ask_ai_btn }}</a>
+  </div>
+{% endif %}
+{% endblock %}

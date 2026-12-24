@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}{{ t.chat_title }} – {{ t.app_name }}{% endblock %}
+
+{% block content %}
+<!-- Screen 2: AI Assistant (Text + Voice + Grounded Sources) -->
+<section class="mb-3">
+  <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+    <div>
+      <h1 class="page-title mb-1">{{ t.chat_title }}</h1>
+      <p class="text-muted mb-0">{{ t.chat_subtitle }}</p>
+    </div>
+    <span class="ai-mode-badge {% if gemini_enabled %}live{% else %}fallback{% endif %}">
+      {% if gemini_enabled %}{{ t.mode_live }}{% else %}{{ t.mode_fallback }}{% endif %}
+    </span>
+  </div>
+</section>
+
+<!-- Quick Starter Prompts -->
+<div class="d-flex flex-wrap gap-2 mb-3">
+  {% for prompt in quick_prompts %}
+    <button type="button" class="prompt-chip quick-ask-btn" data-prompt="{{ prompt }}">
+      {{ prompt }}
+    </button>
+  {% endfor %}
+</div>
+
+<!-- Chat Transcript Window -->
+<section class="chat-panel mb-3" aria-label="Conversation">
+  <div id="chatMessages" class="chat-messages">
+    <div class="chat-bubble bot">
+      <div class="bubble-meta">{{ t.app_name }}</div>
+      <div class="bubble-text">
+        {% if lang == 'ta' %}
+          வணக்கம்! நீங்கள் விவசாயி, மாணவர், பெண், மருத்துவம் அல்லது வீட்டுத் திட்டங்களைப் பற்றி தமிழ், Tanglish அல்லது ஆங்கிலத்தில் கேட்கலாம்.
+        {% elif lang == 'hi' %}
+          नमस्ते! आप किसान, छात्र, महिला, स्वास्थ्य या आवास से जुड़ी सरकारी योजनाओं के बारे में हिन्दी या अंग्रेज़ी में पूछ सकते हैं।
+        {% elif lang == 'te' %}
+          నమస్కారం! రైతులు, విద్యార్థులు, మహిళలు, ఆరోగ్యం, గృహ లేదా చిన్న వ్యాపార ప్రభుత్వ పథకాల గురించి తెలుగు లేదా ఇంగ్లీష్‌లో అడగవచ్చు.
+        {% else %}
+          Hello! Ask me about government schemes for students, farmers, women, health, housing, or small businesses in English, Tamil, Hindi, or Tanglish.
+        {% endif %}
+      </div>
+    </div>
+  </div>
+
+  <!-- Input Area with Optional Voice Microphone -->
+  <form id="chatForm" class="chat-input-bar" autocomplete="off">
+    <div class="d-flex gap-2 align-items-end">
+      <textarea
+        id="chatInput"
+        class="form-control"
+        rows="2"
+        maxlength="500"
+        placeholder="{{ t.chat_placeholder }}"
+        aria-label="{{ t.chat_placeholder }}">{{ prefill }}</textarea>
+      <div class="d-flex flex-column gap-1">
+        <button id="voiceBtn" type="button" class="btn btn-outline-primary voice-btn" title="{{ t.voice_btn }}" aria-label="{{ t.voice_btn }}">
+          🎤 <span class="d-none d-sm-inline">{{ t.voice_btn }}</span>
+        </button>
+        <button id="sendChatBtn" type="submit" class="btn btn-primary send-btn">
+          {{ t.send_btn }}
+        </button>
+      </div>
+    </div>
+    <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-2">
+      <div class="d-flex align-items-center gap-2">
+        <label for="voiceLangSelect" class="small text-muted mb-0">Voice language:</label>
+        <select id="voiceLangSelect" class="form-select form-select-sm w-auto" aria-label="Voice recognition language">
+          <option value="en-IN" {% if speech_locale == 'en-IN' %}selected{% endif %}>English (India)</option>
+          <option value="ta-IN" {% if speech_locale == 'ta-IN' %}selected{% endif %}>தமிழ் (Tamil)</option>
+          <option value="hi-IN" {% if speech_locale == 'hi-IN' %}selected{% endif %}>हिन्दी (Hindi)</option>
+          <option value="te-IN">తెలుగు (Telugu)</option>
+          <option value="kn-IN">ಕನ್ನಡ (Kannada)</option>
+        </select>
+      </div>
+      <div id="voiceStatus" class="small text-muted" aria-live="polite"></div>
+    </div>
+    <div class="small text-danger mt-1">{{ t.privacy_notice }}</div>
+  </form>
+</section>
+
+<div class="d-flex gap-2 flex-wrap">
+  <a href="{{ url_for('eligibility_page', lang=lang) }}" class="btn btn-outline-primary btn-sm">
+    ✓ {{ t.check_elig_btn }}
+  </a>
+  <a href="{{ url_for('home', lang=lang) }}" class="btn btn-outline-secondary btn-sm">
+    ← {{ t.back_home }}
+  </a>
+</div>
+{% endblock %}

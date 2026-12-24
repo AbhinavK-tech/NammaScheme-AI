@@ -1,0 +1,618 @@
+[
+  {
+    "scheme_id": "pm-kisan",
+    "scheme_name": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+    "localized_names": {
+      "en": "PM-KISAN (Pradhan Mantri Kisan Samman Nidhi)",
+      "ta": "பிஎம்-கிசான் (பிரதம மந்திரி கிசான் சம்மான் நிதி)",
+      "hi": "पीएम-किसान (प्रधानमंत्री किसान सम्मान निधि)",
+      "te": "పీఎం-కిసాన్ (ప్రధాన మంత్రి కిసాన్ సమ్మాన్ నిధి)"
+    },
+    "department": "Ministry of Agriculture and Farmers Welfare, Government of India",
+    "state": "All India",
+    "category": "farmers",
+    "target_beneficiaries": "Landholding farmer families owning cultivable land",
+    "keywords": ["farmer", "farming", "agriculture", "kisan", "land", "crop", "விவசாயி", "விவசாயம்", "நிலம்", "किसान", "खेती", "6000", "vivasaayi", "vivasayam"],
+    "eligibility": {
+      "summary": "All landholding farmer families (husband, wife, and minor children) with cultivable land in their name. Excludes income tax payers, institutional landholders, serving/retired regular government employees (except Group D/MTS), pensioners receiving ₹10,000+ per month, and practicing professionals like doctors/engineers/lawyers.",
+      "min_age": 18,
+      "max_age": null,
+      "gender": "any",
+      "occupations": ["farmer"],
+      "max_income": null,
+      "states": ["All India"],
+      "extra_conditions": ["Must own cultivable land as per state land records", "Must not be an income tax payer", "Must complete e-KYC"]
+    },
+    "benefits": "₹6,000 per year transferred directly to bank account in three equal installments of ₹2,000 every four months (Apr–Jul, Aug–Nov, Dec–Mar).",
+    "benefits_localized": {
+      "en": "₹6,000 per year paid directly to your bank account in 3 installments of ₹2,000 each.",
+      "ta": "ஆண்டுக்கு ₹6,000 நேரடியாக வங்கி கணக்கில் 3 தவணைகளில் (ஒவ்வொன்றும் ₹2,000) வழங்கப்படும்.",
+      "hi": "हर साल ₹6,000 सीधे बैंक खाते में ₹2,000 की 3 बराबर किस्तों में दिए जाते हैं।",
+      "te": "సంవత్సరానికి ₹6,000 నేరుగా బ్యాంక్ ఖాతాలో ₹2,000 చొప్పున 3 విడతలుగా జమ చేస్తారు."
+    },
+    "required_documents": [
+      "Proof of identity (Aadhaar card — do NOT share the number in this chat)",
+      "Cultivable land ownership record (Patta / Chitta / Khata-Khatauni)",
+      "Active bank account passbook linked for Direct Benefit Transfer",
+      "Mobile number for e-KYC OTP verification on the official portal"
+    ],
+    "additional_documents": [
+      "Family/ration card details if requested during state verification",
+      "Succession certificate if land ownership recently transferred"
+    ],
+    "application_process": [
+      "Visit the official PM-KISAN portal (pmkisan.gov.in) or your nearest Common Service Centre (CSC).",
+      "Choose 'New Farmer Registration' and enter required state and land record details.",
+      "Complete Aadhaar-based e-KYC only on the official portal or at a CSC.",
+      "Track verification and installment status under 'Know Your Status'."
+    ],
+    "application_url": "https://pmkisan.gov.in/",
+    "source_url": "https://pmkisan.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "pmfby",
+    "scheme_name": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+    "localized_names": {
+      "en": "Pradhan Mantri Fasal Bima Yojana (Crop Insurance)",
+      "ta": "பிரதம மந்திரி பயிர் காப்பீட்டுத் திட்டம் (PMFBY)",
+      "hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)",
+      "te": "ప్రధాన మంత్రి ఫసల్ బీమా యోజన (పంట బీమా)"
+    },
+    "department": "Ministry of Agriculture and Farmers Welfare, Government of India",
+    "state": "All India",
+    "category": "farmers",
+    "target_beneficiaries": "Loanee and non-loanee farmers including tenant farmers and sharecroppers growing notified crops",
+    "keywords": ["crop insurance", "flood", "drought", "rain", "loss", "farmer", "fasal", "bima", "பயிர்", "காப்பீடு", "வெள்ளம்", "வறட்சி", "फसल", "बीमा", "किसान", "payir"],
+    "eligibility": {
+      "summary": "All farmers (including tenant farmers and sharecroppers) cultivating notified crops in notified areas during Kharif or Rabi seasons.",
+      "min_age": 18,
+      "max_age": null,
+      "gender": "any",
+      "occupations": ["farmer", "agricultural_worker"],
+      "max_income": null,
+      "states": ["All India"],
+      "extra_conditions": ["Must grow a notified crop in a notified area", "Must apply before the seasonal cut-off date"]
+    },
+    "benefits": "Subsidized crop insurance protecting against natural calamities, pests, and crop loss. Farmer premium share is capped at 2% (Kharif), 1.5% (Rabi), and 5% (commercial/horticultural crops).",
+    "benefits_localized": {
+      "en": "Low-cost crop insurance: farmers pay only up to 2% (Kharif), 1.5% (Rabi), or 5% (commercial crops) premium.",
+      "ta": "குறைந்த கட்டண பயிர் காப்பீடு: காரீஃப் பயிர்களுக்கு 2%, ரபி பயிர்களுக்கு 1.5%, வணிகப் பயிர்களுக்கு 5% மட்டுமே விவசாயி பங்கு.",
+      "hi": "कम प्रीमियम वाला फसल बीमा: खरीफ के लिए अधिकतम 2%, रबी के लिए 1.5% और बागवानी/व्यावसायिक फसलों के लिए 5%।",
+      "te": "తక్కువ ప్రీమియంతో పంట బీమా: ఖరీఫ్‌కు గరిష్టంగా 2%, రబీకి 1.5%, వాణిజ్య పంటలకు 5% మాత్రమే రైతు వాటా."
+    },
+    "required_documents": [
+      "Identity proof (Aadhaar card — never share in chat)",
+      "Land record / Patta / tenancy agreement (for sharecroppers)",
+      "Bank passbook details for claim settlement",
+      "Sowing certificate or self-declaration of crop sown"
+    ],
+    "additional_documents": [
+      "Passport-size photograph",
+      "Crop loss intimation proof if filing a localized disaster claim within 72 hours"
+    ],
+    "application_process": [
+      "Visit pmfby.gov.in, your bank branch, or a nearby CSC before the seasonal deadline.",
+      "Select season, district, notified crop, and cultivated area.",
+      "Upload land/sowing documents and pay the subsidized farmer premium.",
+      "Download the policy receipt and keep it for claim tracking."
+    ],
+    "application_url": "https://pmfby.gov.in/",
+    "source_url": "https://pmfby.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "ayushman-pmjay",
+    "scheme_name": "Ayushman Bharat – PM-JAY",
+    "localized_names": {
+      "en": "Ayushman Bharat – PM-JAY (Health Insurance)",
+      "ta": "ஆயுஷ்மான் பாரத் – PM-JAY (மருத்துவ காப்பீடு)",
+      "hi": "आयुष्मान भारत – पीएम-जेएवाई (स्वास्थ्य बीमा)",
+      "te": "ఆయుష్మాన్ భారత్ – PM-JAY (ఆరోగ్య బీమా)"
+    },
+    "department": "National Health Authority, Ministry of Health & Family Welfare",
+    "state": "All India",
+    "category": "health",
+    "target_beneficiaries": "Low-income and vulnerable families identified under SECC/state eligibility lists",
+    "keywords": ["health", "hospital", "medical", "insurance", "treatment", "doctor", "disease", "senior", "மருத்துவம்", "காப்பீடு", "மருத்துவமனை", "स्वास्थ्य", "अस्पताल", "इलाज", "बीमा", "maruthuvam", "ayushman"],
+    "eligibility": {
+      "summary": "Economically vulnerable families listed in the SECC database or state-integrated health schemes. Senior citizens and state-specific rules may extend coverage. Check official eligibility on beneficiary.nha.gov.in.",
+      "min_age": null,
+      "max_age": null,
+      "gender": "any",
+      "occupations": ["any"],
+      "max_income": 250000,
+      "states": ["All India"],
+      "extra_conditions": ["Must appear in eligible SECC/state beneficiary list (or qualify under applicable senior-citizen expansion)", "Check eligibility on beneficiary.nha.gov.in"]
+    },
+    "benefits": "Cashless secondary and tertiary hospital care up to ₹5,00,000 per family per year at empanelled public and private hospitals across India.",
+    "benefits_localized": {
+      "en": "Up to ₹5 lakh per family per year in cashless treatment at empanelled government and private hospitals.",
+      "ta": "அரசு மற்றும் பதிவு செய்யப்பட்ட தனியார் மருத்துவமனைகளில் ஆண்டுக்கு ஒரு குடும்பத்திற்கு ₹5 லட்சம் வரை கட்டணமில்லா சிகிச்சை.",
+      "hi": "सरकारी और सूचीबद्ध निजी अस्पतालों में प्रति परिवार प्रति वर्ष ₹5 लाख तक का कैशलेस इलाज।",
+      "te": "ప్రభుత్వ మరియు ఎంప్యానెల్ ప్రైవేట్ ఆసుపత్రులలో ప్రతి కుటుంబానికి సంవత్సరానికి ₹5 లక్షల వరకు ఉచిత (క్యాష్‌లెస్) చికిత్స."
+    },
+    "required_documents": [
+      "Identity proof (Aadhaar card — never share in chat)",
+      "Ration card or family ID / state beneficiary card",
+      "Active mobile number for official portal OTP check"
+    ],
+    "additional_documents": [
+      "Income certificate or state health card (e.g., CMCHIS card in Tamil Nadu) if applicable"
+    ],
+    "application_process": [
+      "Visit the official Beneficiary Portal (beneficiary.nha.gov.in) or use the official Ayushman App.",
+      "Check if your family is listed using State, District, Name, or Ration Card details.",
+      "Complete official e-KYC online or at an empanelled hospital (Ayushman Mitra) / CSC.",
+      "Download your digital Ayushman Card. Helpline: 14555."
+    ],
+    "application_url": "https://beneficiary.nha.gov.in/",
+    "source_url": "https://pmjay.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "nsp-post-matric",
+    "scheme_name": "Post-Matric Scholarship (SC/ST/OBC) – National Scholarship Portal",
+    "localized_names": {
+      "en": "Post-Matric Scholarship (SC/ST/OBC) – NSP",
+      "ta": "மெட்ரிக் பிந்தைய கல்வி உதவித்தொகை (SC/ST/OBC) – NSP",
+      "hi": "पोस्ट-मैट्रिक छात्रवृत्ति (SC/ST/OBC) – NSP",
+      "te": "పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (SC/ST/OBC) – NSP"
+    },
+    "department": "Ministry of Social Justice & Empowerment / Ministry of Tribal Affairs",
+    "state": "All India",
+    "category": "students",
+    "target_beneficiaries": "SC, ST, and OBC students enrolled in Class 11, 12, diploma, ITI, UG, or PG courses",
+    "keywords": ["student", "scholarship", "college", "school", "education", "study", "fees", "sc", "st", "obc", "மாணவர்", "உதவித்தொகை", "கல்லூரி", "கல்வி", "छात्र", "छात्रवृत्ति", "कॉलेज", "पढ़ाई", "padippu", "maanavar"],
+    "eligibility": {
+      "summary": "Students who passed Class 10 and are studying in a recognized post-matric course (Class 11 to PG/ITI/diploma). Typical annual family income limit is up to ₹2.5 lakh for SC/ST (OBC limits vary by scheme/state, often ₹1.5–₹2.5 lakh).",
+      "min_age": 15,
+      "max_age": 35,
+      "gender": "any",
+      "occupations": ["student"],
+      "max_income": 250000,
+      "states": ["All India"],
+      "extra_conditions": ["Must belong to SC, ST, or OBC/EBC category", "Must be enrolled in a recognized Class 11+ / college / ITI / diploma course", "Minimum 75% attendance typically required for renewal"]
+    },
+    "benefits": "Financial support covering tuition/compulsory fees and maintenance allowance depending on course level and day-scholar/hosteller status (rates vary by state and sub-scheme).",
+    "benefits_localized": {
+      "en": "Covers eligible tuition fees and maintenance allowance for Class 11, 12, ITI, diploma, UG, and PG students.",
+      "ta": "11, 12-ஆம் வகுப்பு, ITI, டிப்ளமோ, இளங்கலை மற்றும் முதுகலை மாணவர்களுக்கு கல்விக் கட்டணம் மற்றும் பராமரிப்பு உதவித்தொகை.",
+      "hi": "कक्षा 11, 12, आईटीआई, डिप्लोमा, स्नातक और स्नातकोत्तर छात्रों के लिए ट्यूशन फीस और रखरखाव भत्ते की सहायता।",
+      "te": "11, 12 తరగతులు, ITI, డిప్లొమా, డిగ్రీ మరియు పీజీ విద్యార్థులకు ట్యూషన్ ఫీజు మరియు నిర్వహణ భత్యం."
+    },
+    "required_documents": [
+      "Community/Caste certificate issued by competent revenue authority",
+      "Valid annual family income certificate",
+      "Previous qualifying exam marksheet (Class 10 or last year)",
+      "Current institution admission proof / fee receipt",
+      "Bank passbook linked for Direct Benefit Transfer",
+      "Identity proof (Aadhaar for One-Time Registration on NSP only)"
+    ],
+    "additional_documents": [
+      "Domicile/residence certificate",
+      "Passport-size photograph",
+      "Disability certificate (UDID), if applicable",
+      "Hostel certificate (for hosteller allowance)"
+    ],
+    "application_process": [
+      "Complete One-Time Registration (OTR) on scholarships.gov.in to get a 14-digit OTR ID.",
+      "Log in and select the Post-Matric Scholarship for your category and home state.",
+      "Fill academic details and upload clear scanned certificates.",
+      "Submit online and inform your school/college nodal officer for verification."
+    ],
+    "application_url": "https://scholarships.gov.in/",
+    "source_url": "https://scholarships.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "pm-ujjwala",
+    "scheme_name": "Pradhan Mantri Ujjwala Yojana (PMUY)",
+    "localized_names": {
+      "en": "Pradhan Mantri Ujjwala Yojana (Free LPG Connection)",
+      "ta": "பிரதம மந்திரி உஜ்வாலா யோஜனா (இலவச எரிவாயு இணைப்பு)",
+      "hi": "प्रधानमंत्री उज्ज्वला योजना (निःशुल्क एलपीजी कनेक्शन)",
+      "te": "ప్రధాన మంత్రి ఉజ్వల యోజన (ఉచిత LPG గ్యాస్ కనెక్షన్)"
+    },
+    "department": "Ministry of Petroleum and Natural Gas, Government of India",
+    "state": "All India",
+    "category": "women",
+    "target_beneficiaries": "Adult women from poor/eligible households without an existing LPG connection",
+    "keywords": ["woman", "women", "gas", "lpg", "cylinder", "stove", "cooking", "kitchen", "ujjwala", "பெண்", "பெண்கள்", "சமையல் எரிவாயு", "சிலிண்டர்", "महिला", "गैस", "सिलेंडर", "उज्ज्वला", "penn", "gas connection"],
+    "eligibility": {
+      "summary": "Adult woman (18+) belonging to an eligible poor household (SC/ST, PMAY, AAY, SECC 2011, MBC, forest dweller, or eligible 14-point declaration) whose household does not already have an LPG connection.",
+      "min_age": 18,
+      "max_age": null,
+      "gender": "female",
+      "occupations": ["any"],
+      "max_income": 250000,
+      "states": ["All India"],
+      "extra_conditions": ["Applicant must be an adult woman", "No existing LPG connection in the household", "Must belong to an eligible low-income category"]
+    },
+    "benefits": "Deposit-free LPG connection with ₹1,600 support (14.2 kg cylinder) or ₹1,150 (5 kg), first refill and stove free of cost, plus targeted refill subsidy (e.g., ₹300 per cylinder for eligible beneficiaries up to capped refills).",
+    "benefits_localized": {
+      "en": "Deposit-free LPG connection (₹1,600 support), free first refill and stove, plus targeted refill subsidy.",
+      "ta": "வைப்புத்தொகை இல்லாத LPG இணைப்பு (₹1,600 உதவி), முதல் சிலிண்டர் மற்றும் அடுப்பு இலவசம், மற்றும் சிலிண்டர் மானியம்.",
+      "hi": "बिना जमा राशि के एलपीजी कनेक्शन (₹1,600 सहायता), पहला रीफिल व चूल्हा मुफ्त और पात्र रीफिल पर सब्सिडी।",
+      "te": "డిపాజిట్ లేని LPG కనెక్షన్ (₹1,600 సహాయం), మొదటి సిలిండర్ మరియు స్టవ్ ఉచితం, అలాగే రీఫిల్ సబ్సిడీ."
+    },
+    "required_documents": [
+      "Identity and address proof (Aadhaar / Voter ID / Ration Card)",
+      "Ration card or family composition certificate",
+      "Bank account details for subsidy transfer",
+      "Passport-size photograph"
+    ],
+    "additional_documents": [
+      "Caste certificate (if applying under SC/ST category)",
+      "14-point deprivation declaration (available at distributor or portal, if not in SECC list)"
+    ],
+    "application_process": [
+      "Visit pmuy.gov.in and choose 'Apply for New Ujjwala Connection', or visit a nearby LPG distributor (Indane, HP, Bharat Gas).",
+      "Submit the KYC form with required copies and family details.",
+      "After de-duplication check, the distributor installs the connection."
+    ],
+    "application_url": "https://www.pmuy.gov.in/",
+    "source_url": "https://www.pmuy.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "sukanya-samriddhi",
+    "scheme_name": "Sukanya Samriddhi Yojana (SSY)",
+    "localized_names": {
+      "en": "Sukanya Samriddhi Yojana (Girl Child Savings)",
+      "ta": "சுகன்யா சம்ரித்தி யோஜனா (செல்வமகள் சேமிப்பு)",
+      "hi": "सुकन्या समृद्धि योजना (बालिका बचत योजना)",
+      "te": "సుకన్య సమృద్ధి యోజన (బాలికల పొదుపు పథకం)"
+    },
+    "department": "Ministry of Finance (National Savings Institute / India Post & Banks)",
+    "state": "All India",
+    "category": "women",
+    "target_beneficiaries": "Parents/legal guardians opening a savings account for a girl child below age 10",
+    "keywords": ["girl", "daughter", "child", "savings", "post office", "interest", "marriage", "education", "sukanya", "பெண் குழந்தை", "மகள்", "சேமிப்பு", "செல்வமகள்", "बेटी", "बचत", "सुकन्या", "magal"],
+    "eligibility": {
+      "summary": "Resident Indian parent or legal guardian can open an account for a girl child under 10 years of age. Maximum two accounts per family (exceptions for twins/triplets).",
+      "min_age": 0,
+      "max_age": 10,
+      "gender": "female",
+      "occupations": ["any"],
+      "max_income": null,
+      "states": ["All India"],
+      "extra_conditions": ["Girl child must be below 10 years old at account opening", "Maximum 2 accounts per family (except twins/triplets)", "Must be resident Indian citizens"]
+    },
+    "benefits": "Government-backed small savings scheme with high compound interest (check current quarterly rate at India Post/nsiindia.gov.in — recently 8.2% p.a.), tax-exempt status (EEE), and up to 50% withdrawal allowed after age 18 for higher education.",
+    "benefits_localized": {
+      "en": "High government-backed interest rate (check latest quarterly rate), tax-free returns, and up to 50% withdrawal after age 18 for higher studies.",
+      "ta": "அரசு உத்தரவாதத்துடன் அதிக வட்டி (தற்போதைய காலாண்டு வட்டியை அஞ்சலகத்தில் சரிபார்க்கவும்), வரிவிலக்கு, மற்றும் 18 வயதிற்குப் பிறகு உயர்கல்விக்கு 50% வரை எடுக்கலாம்.",
+      "hi": "सरकारी गारंटी के साथ उच्च ब्याज दर (ताजा तिमाही दर डाकघर/पोर्टल पर जांचें), कर-मुक्त लाभ और 18 वर्ष के बाद उच्च शिक्षा हेतु 50% निकासी।",
+      "te": "ప్రభుత్వ హామీతో అధిక వడ్డీ రేటు (తాజా వడ్డీని పోస్టాఫీసులో చూడండి), పన్ను మినహాయింపు, 18 ఏళ్ల తర్వాత ఉన్నత చదువులకు 50% వరకు ఉపసంహరణ."
+    },
+    "required_documents": [
+      "Birth certificate of the girl child",
+      "Identity and address proof of parent or legal guardian",
+      "Passport-size photographs of parent/guardian and child",
+      "Minimum initial deposit (₹250 to open)"
+    ],
+    "additional_documents": [
+      "Medical proof if opening a third account for twins/triplets"
+    ],
+    "application_process": [
+      "Visit your nearest Post Office or authorized public/private sector bank.",
+      "Ask for the Sukanya Samriddhi Account opening form.",
+      "Submit the birth certificate, guardian KYC copies, and initial deposit (₹250 minimum).",
+      "Receive the passbook and deposit yearly for 15 years (matures at 21 years from opening)."
+    ],
+    "application_url": "https://www.nsiindia.gov.in/",
+    "source_url": "https://www.nsiindia.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "pm-mudra",
+    "scheme_name": "Pradhan Mantri Mudra Yojana (PMMY)",
+    "localized_names": {
+      "en": "Pradhan Mantri Mudra Yojana (Small Business Loan)",
+      "ta": "பிரதம மந்திரி முத்ரா யோஜனா (சிறு தொழில் கடன்)",
+      "hi": "प्रधानमंत्री मुद्रा योजना (लघु व्यवसाय ऋण)",
+      "te": "ప్రధాన మంత్రి ముద్రా యోజన (చిన్న వ్యాపార రుణం)"
+    },
+    "department": "Department of Financial Services, Ministry of Finance",
+    "state": "All India",
+    "category": "business",
+    "target_beneficiaries": "Micro-entrepreneurs, shopkeepers, self-employed youth, and women starting or expanding non-farm businesses",
+    "keywords": ["loan", "business", "shop", "startup", "mudra", "self employed", "dairy", "tailoring", "கடன்", "தொழில்", "கடை", "முத்ரா", "ऋण", "लोन", "व्यापार", "दुकान", "मुद्रा", "thozhil", "kadan"],
+    "eligibility": {
+      "summary": "Any Indian citizen with a viable non-farm income-generating business plan (manufacturing, trade, services, or allied activities like dairy/poultry). Applicant must not be a bank loan defaulter.",
+      "min_age": 18,
+      "max_age": 65,
+      "gender": "any",
+      "occupations": ["self_employed", "business", "artisan", "woman_entrepreneur", "youth"],
+      "max_income": null,
+      "states": ["All India"],
+      "extra_conditions": ["Must be for a non-farm income-generating activity or allied agriculture", "Applicant must not be a defaulter to any bank"]
+    },
+    "benefits": "Collateral-free business loans in four categories: Shishu (up to ₹50,000), Kishore (₹50,001 to ₹5 lakh), Tarun (₹5 lakh to ₹10 lakh), and Tarun Plus (₹10 lakh to ₹20 lakh for prior repaid Tarun borrowers).",
+    "benefits_localized": {
+      "en": "Collateral-free business loans: Shishu (up to ₹50,000), Kishore (₹50k–₹5L), Tarun (₹5L–₹10L), and Tarun Plus (₹10L–₹20L for eligible repeat borrowers).",
+      "ta": "பிணையமில்லா தொழில் கடன்: சிசு (₹50,000 வரை), கிஷோர் (₹5 லட்சம் வரை), தருண் (₹10 லட்சம் வரை), தருண் பிளஸ் (₹20 லட்சம் வரை).",
+      "hi": "बिना गारंटी के बिजनेस लोन: शिशु (₹50,000 तक), किशोर (₹5 लाख तक), तरुण (₹10 लाख तक), तरुण प्लस (₹20 लाख तक)।",
+      "te": "పూచీకత్తు లేని వ్యాపార రుణాలు: శిశు (₹50,000 వరకు), కిశోర్ (₹5 లక్షల వరకు), తరుణ్ (₹10 లక్షల వరకు), తరుణ్ ప్లస్ (₹20 లక్షల వరకు)."
+    },
+    "required_documents": [
+      "Identity and address proof (Voter ID / Aadhaar / Passport / Driving Licence)",
+      "Simple business plan / quotation for machinery or stock",
+      "Passport-size photographs",
+      "Bank statement (usually last 6 months, if available)"
+    ],
+    "additional_documents": [
+      "Business registration / Udyam registration certificate (if existing)",
+      "Category certificate (SC/ST/OBC/Minority) if applicable",
+      "Rental agreement of shop/workplace (if rented)"
+    ],
+    "application_process": [
+      "Check loan options on JanSamarth (jansamarth.in) or mudra.org.in.",
+      "Prepare a short plan showing what the loan will be used for.",
+      "Apply online via JanSamarth or visit a participating bank / microfinance institution.",
+      "Bank verifies details and disburses the loan without asking for property collateral."
+    ],
+    "application_url": "https://www.jansamarth.in/",
+    "source_url": "https://www.mudra.org.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "pmay-gramin",
+    "scheme_name": "Pradhan Mantri Awas Yojana – Gramin (PMAY-G)",
+    "localized_names": {
+      "en": "Pradhan Mantri Awas Yojana – Gramin (Rural Housing)",
+      "ta": "பிரதம மந்திரி ஆவாஸ் யோஜனா – கிராமின் (கிராம வீடு)",
+      "hi": "प्रधानमंत्री आवास योजना – ग्रामीण (पक्का घर)",
+      "te": "ప్రధాన మంత్రి ఆవాస్ యోజన – గ్రామీణ్ (పక్కా ఇల్లు)"
+    },
+    "department": "Ministry of Rural Development, Government of India",
+    "state": "All India",
+    "category": "housing",
+    "target_beneficiaries": "Houseless rural families and households living in 0, 1, or 2-room kutcha houses",
+    "keywords": ["house", "home", "housing", "rural", "village", "kutcha", "pmay", "வீடு", "கிராமம்", "கட்ட", "घर", "आवास", "गांव", "मकान", "veedu"],
+    "eligibility": {
+      "summary": "Rural households that are houseless or live in dilapidated/kutcha houses, identified through SECC/Awaas+ lists and verified by Gram Sabha. Excludes government employees, income-tax payers, and households owning motorized 3/4-wheelers or mechanized farm equipment.",
+      "min_age": 18,
+      "max_age": null,
+      "gender": "any",
+      "occupations": ["rural_worker", "farmer", "daily_wage", "artisan"],
+      "max_income": 180000,
+      "states": ["All India"],
+      "extra_conditions": ["Must reside in a rural area", "Must be houseless or living in a 0/1/2-room kutcha house", "Must be selected via SECC / Awaas+ and Gram Sabha verification"]
+    },
+    "benefits": "Financial grant of ₹1,20,000 in plain areas (₹1,30,000 in hilly/difficult/North-Eastern areas) for building a pucca house (min 25 sq.m), plus convergence support for toilet (₹12,000 under SBM-G) and 90–95 days of MGNREGA wage support.",
+    "benefits_localized": {
+      "en": "₹1.20 lakh grant (₹1.30 lakh in hilly areas) for a pucca house, plus ₹12,000 toilet support and MGNREGA labour days.",
+      "ta": "கிராமப்புற வீடு கட்ட ₹1.20 லட்சம் (மலைப்பகுதியில் ₹1.30 லட்சம்) மானியம், கழிப்பறைக்கு ₹12,000 மற்றும் 100 நாள் வேலைத் திட்ட உதவி.",
+      "hi": "पक्का घर बनाने के लिए ₹1.20 लाख (पहाड़ी क्षेत्रों में ₹1.30 लाख), शौचालय के लिए ₹12,000 और मनरेगा मजदूरी सहायता।",
+      "te": "పక్కా ఇల్లు కట్టుకోవడానికి ₹1.20 లక్షలు (కొండ ప్రాంతాల్లో ₹1.30 లక్షలు), మరుగుదొడ్డికి ₹12,000 మరియు ఉపాధి హామీ సహాయం."
+    },
+    "required_documents": [
+      "Identity proof (Aadhaar card for official Gram Panchayat e-KYC)",
+      "Bank or Post Office passbook details",
+      "MGNREGA Job Card number (if available)",
+      "Active mobile number"
+    ],
+    "additional_documents": [
+      "Land/house-site proof as requested by local Panchayat",
+      "Swachh Bharat Mission (SBM) ID if claiming toilet assistance"
+    ],
+    "application_process": [
+      "Check if your name appears in the PMAY-G/Awaas+ beneficiary list on pmayg.nic.in or at your Gram Panchayat office.",
+      "Attend Gram Sabha verification when scheduled in your village.",
+      "Installments are paid directly to the bank account based on geo-tagged construction stages."
+    ],
+    "application_url": "https://pmayg.nic.in/",
+    "source_url": "https://pmayg.nic.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "pm-vishwakarma",
+    "scheme_name": "PM Vishwakarma Scheme",
+    "localized_names": {
+      "en": "PM Vishwakarma (Artisans & Craftspeople)",
+      "ta": "பிஎம் விஸ்வகர்மா திட்டம் (கைவினைஞர்கள்)",
+      "hi": "पीएम विश्वकर्मा योजना (कारीगर व शिल्पकार)",
+      "te": "పీఎం విశ్వకర్మ పథకం (వృత్తి కళాకారులు)"
+    },
+    "department": "Ministry of Micro, Small and Medium Enterprises (MSME)",
+    "state": "All India",
+    "category": "business",
+    "target_beneficiaries": "Traditional artisans and craftspeople in 18 notified trades (carpenter, tailor, blacksmith, potter, mason, barber, etc.)",
+    "keywords": ["artisan", "carpenter", "tailor", "barber", "potter", "mason", "goldsmith", "craft", "toolkit", "vishwakarma", "கைவினைஞர்", "தச்சர்", "தையல்காரர்", "கொத்தனார்", "कारीगर", "बढ़ई", "दर्जी", "विश्वकर्मा", "thachhar", "tailoring"],
+    "eligibility": {
+      "summary": "Self-employed artisans aged 18+ working with hands and tools in 18 designated traditional trades. Government employees and their family members are excluded. One member per family can register.",
+      "min_age": 18,
+      "max_age": null,
+      "gender": "any",
+      "occupations": ["artisan", "self_employed", "daily_wage"],
+      "max_income": null,
+      "states": ["All India"],
+      "extra_conditions": ["Must work in one of the 18 notified traditional trades", "Must not have taken PMEGP/PM SVANidhi/Mudra-type collateral-free loans in past 5 years", "Not a government employee or family member of one"]
+    },
+    "benefits": "Official ID & certificate, skill training with ₹500/day stipend, up to ₹15,000 toolkit e-voucher, and collateral-free loans up to ₹1 lakh (1st tranche) and ₹2 lakh (2nd tranche) at 5% concessional interest.",
+    "benefits_localized": {
+      "en": "ID card, training with ₹500/day stipend, ₹15,000 toolkit voucher, and low-interest (5%) collateral-free loan up to ₹3 lakh total.",
+      "ta": "அடையாள அட்டை, நாள் ஒன்றுக்கு ₹500 பயிற்சி உதவித்தொகை, ₹15,000 கருவித்தொகுப்பு வவுச்சர், மற்றும் 5% வட்டியில் ₹3 லட்சம் வரை கடன்.",
+      "hi": "पहचान पत्र, ₹500/दिन प्रशिक्षण भत्ता, ₹15,000 टूलकिट वाउचर और 5% ब्याज पर कुल ₹3 लाख तक का बिना गारंटी ऋण।",
+      "te": "గుర్తింపు కార్డు, రోజుకు ₹500 శిక్షణా భత్యం, ₹15,000 టూల్‌కిట్ వౌచర్ మరియు 5% వడ్డీకి ₹3 లక్షల వరకు పూచీకత్తు లేని రుణం."
+    },
+    "required_documents": [
+      "Identity proof (Aadhaar linked to mobile — never share in chat)",
+      "Ration card / family member details",
+      "Bank passbook details",
+      "Details of your traditional trade"
+    ],
+    "additional_documents": [
+      "Existing craft/association certificate if available"
+    ],
+    "application_process": [
+      "Visit your nearest Common Service Centre (CSC) or register via pmvishwakarma.gov.in.",
+      "Complete three-step verification (Gram Panchayat/ULB, District Committee, Screening Committee).",
+      "Attend basic training to unlock the ₹15,000 toolkit voucher and loan options."
+    ],
+    "application_url": "https://www.pmvishwakarma.gov.in/",
+    "source_url": "https://www.pmvishwakarma.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "mgnrega",
+    "scheme_name": "MGNREGA (100-Day Rural Employment Guarantee)",
+    "localized_names": {
+      "en": "MGNREGA (100-Day Rural Employment)",
+      "ta": "மகாத்மா காந்தி தேசிய ஊரக வேலை உறுதித் திட்டம் (100 நாள் வேலை)",
+      "hi": "मनरेगा (100 दिन ग्रामीण रोजगार गारंटी)",
+      "te": "మహాత్మా గాంధీ జాతీయ గ్రామీణ ఉపాధి హామీ (100 రోజుల పని)"
+    },
+    "department": "Ministry of Rural Development, Government of India",
+    "state": "All India",
+    "category": "employment",
+    "target_beneficiaries": "Adult members of rural households willing to do unskilled manual work",
+    "keywords": ["job", "work", "employment", "100 days", "rural", "village", "wage", "labour", "mgnrega", "nrega", "வேலை", "கிராமம்", "100 நாள்", "रोजगार", "काम", "मनरेगा", "मजदूरी", "velai"],
+    "eligibility": {
+      "summary": "Any Indian citizen aged 18+ residing in a rural area whose household volunteers to perform unskilled manual work and obtains a Gram Panchayat Job Card.",
+      "min_age": 18,
+      "max_age": null,
+      "gender": "any",
+      "occupations": ["rural_worker", "daily_wage", "unemployed", "farmer"],
+      "max_income": null,
+      "states": ["All India"],
+      "extra_conditions": ["Must reside in a rural area", "Household must apply for/hold an MGNREGA Job Card at the Gram Panchayat"]
+    },
+    "benefits": "Legal guarantee of at least 100 days of wage employment per financial year per rural household. Equal pay for men and women, work within 5 km (or extra allowance), paid directly to bank/post office account.",
+    "benefits_localized": {
+      "en": "Guaranteed 100 days of paid unskilled work per year per rural household, with equal wages for men and women.",
+      "ta": "கிராமப்புற குடும்பத்திற்கு ஆண்டுக்கு 100 நாட்கள் உறுதிசெய்யப்பட்ட கூலி வேலை; ஆண்களுக்கும் பெண்களுக்கும் சம ஊதியம்.",
+      "hi": "हर ग्रामीण परिवार को साल में कम से कम 100 दिन के रोजगार की गारंटी और महिला-पुरुष को समान मजदूरी।",
+      "te": "ప్రతి గ్రామీణ కుటుంబానికి సంవత్సరానికి 100 రోజుల ఉపాధి హామీ మరియు పురుషులు, మహిళలకు సమాన వేతనం."
+    },
+    "required_documents": [
+      "Proof of rural residence and age (Voter ID / Ration Card / Aadhaar)",
+      "Bank or Post Office passbook details",
+      "Passport-size photographs of adult household members",
+      "Written application submitted at the local Gram Panchayat"
+    ],
+    "additional_documents": [
+      "Existing Job Card (if demanding work rather than registering fresh)"
+    ],
+    "application_process": [
+      "Submit an application for a Job Card at your local Gram Panchayat office (free of cost).",
+      "After verification, collect your household Job Card.",
+      "Submit a written work demand whenever work is needed; work must be given within 15 days."
+    ],
+    "application_url": "https://nrega.nic.in/",
+    "source_url": "https://nrega.nic.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "tn-kmut",
+    "scheme_name": "Kalaignar Magalir Urimai Thogai Thittam (KMUT)",
+    "localized_names": {
+      "en": "Kalaignar Magalir Urimai Thogai (₹1,000/month – Tamil Nadu)",
+      "ta": "கலைஞர் மகளிர் உரிமைத் தொகை திட்டம் (மாதம் ₹1,000)",
+      "hi": "कलैगनार मगलिर उरिमाई थोगई (₹1,000/माह – तमिलनाडु)",
+      "te": "కలైజ్ఞర్ మగళిర్ ఉరిమై తొగై (నెలకు ₹1,000 – తమిళనాడు)"
+    },
+    "department": "Special Programme Implementation Department, Government of Tamil Nadu",
+    "state": "Tamil Nadu",
+    "category": "women",
+    "target_beneficiaries": "Eligible women heads of households residing permanently in Tamil Nadu",
+    "keywords": ["tamil nadu", "magalir", "urimai", "thogai", "kmut", "1000", "women", "homemaker", "housewife", "மகளிர்", "உரிமைத் தொகை", "பெண்கள்", "தமிழ்நாடு", "तमिलनाडु", "महिला", "1000"],
+    "eligibility": {
+      "summary": "Woman head of a family residing permanently in Tamil Nadu with annual family income below ₹2.5 lakh, less than 5 acres wet land (or 10 acres dry land), annual electricity use under 3,600 units, and no income-tax payer or regular government employee in the family.",
+      "min_age": 21,
+      "max_age": null,
+      "gender": "female",
+      "occupations": ["homemaker", "daily_wage", "farmer", "self_employed", "unemployed", "any"],
+      "max_income": 250000,
+      "states": ["Tamil Nadu"],
+      "extra_conditions": ["Must be a permanent resident of Tamil Nadu", "Woman head of household on family ration card", "Annual electricity use below 3,600 units & land below 5 acres wet / 10 acres dry", "Not an income tax payer or regular government employee"]
+    },
+    "benefits": "₹1,000 per month transferred directly into the woman beneficiary's bank account via Direct Benefit Transfer (₹12,000 per year).",
+    "benefits_localized": {
+      "en": "₹1,000 every month (₹12,000/year) transferred directly into the eligible woman head of family's bank account.",
+      "ta": "தகுதியான குடும்பத் தலைவிக்கு மாதம் ₹1,000 (ஆண்டுக்கு ₹12,000) நேரடியாக வங்கி கணக்கில் வரவு வைக்கப்படும்.",
+      "hi": "पात्र महिला परिवार मुखिया के बैंक खाते में हर महीने ₹1,000 (₹12,000/वर्ष) सीधे भेजे जाते हैं।",
+      "te": "అర్హత కలిగిన కుటుంబ యజమానురాలు అయిన మహిళ బ్యాంక్ ఖాతాలో నెలకు ₹1,000 (సంవత్సరానికి ₹12,000) జమ చేస్తారు."
+    },
+    "required_documents": [
+      "Tamil Nadu Smart Ration Card (Family Card)",
+      "Identity proof (Aadhaar card — never share in chat)",
+      "Electricity bill consumer number (annual usage check)",
+      "Active bank account passbook details"
+    ],
+    "additional_documents": [
+      "Income details / land details if requested during field verification"
+    ],
+    "application_process": [
+      "Check official notifications, status, or appeal windows at kmut.tn.gov.in.",
+      "Applications/appeals are accepted during official Tamil Nadu government camp or e-Sevai windows.",
+      "Verify status using your official application details on the portal."
+    ],
+    "application_url": "https://kmut.tn.gov.in/",
+    "source_url": "https://kmut.tn.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  },
+  {
+    "scheme_id": "tn-pudhumai-penn",
+    "scheme_name": "Pudhumai Penn Scheme (Higher Education Assurance – TN)",
+    "localized_names": {
+      "en": "Pudhumai Penn Scheme (₹1,000/month for Girl Students – TN)",
+      "ta": "புதுமைப் பெண் திட்டம் (மாணவிகளுக்கு மாதம் ₹1,000)",
+      "hi": "पुदुमई पेन योजना (छात्राओं को ₹1,000/माह – तमिलनाडु)",
+      "te": "పుదుమై పెణ్ పథకం (విద్యార్థినులకు నెలకు ₹1,000 – తమిళనాడు)"
+    },
+    "department": "Social Welfare & Women Empowerment Department, Government of Tamil Nadu",
+    "state": "Tamil Nadu",
+    "category": "students",
+    "target_beneficiaries": "Girl students who studied Classes 6–12 in Tamil Nadu government schools and are pursuing higher education",
+    "keywords": ["pudhumai", "penn", "girl student", "college", "scholarship", "tamil nadu", "1000", "iti", "diploma", "புதுமைப் பெண்", "மாணவி", "கல்லூரி", "தமிழ்நாடு", "छात्रा", "तमिलनाडु", "pudumai penn"],
+    "eligibility": {
+      "summary": "Female students in Tamil Nadu who studied from Classes 6 to 12 in recognized government schools (check latest government-aided updates on official portal) and are currently enrolled in a UG degree, diploma, ITI, or recognized higher education course.",
+      "min_age": 16,
+      "max_age": 30,
+      "gender": "female",
+      "occupations": ["student"],
+      "max_income": null,
+      "states": ["Tamil Nadu"],
+      "extra_conditions": ["Must have studied Classes 6–12 in Tamil Nadu government schools", "Must be enrolled in UG degree, diploma, ITI, or professional course", "Can be received alongside other scholarships"]
+    },
+    "benefits": "₹1,000 per month transferred directly into the student's bank account until completion of their undergraduate degree, diploma, or ITI course.",
+    "benefits_localized": {
+      "en": "₹1,000 every month directly into the student's bank account until finishing college/diploma/ITI — even alongside other scholarships.",
+      "ta": "கல்லூரி, டிப்ளமோ அல்லது ITI படிப்பு முடியும் வரை மாதம் ₹1,000 நேரடியாக மாணவியின் வங்கி கணக்கில் வழங்கப்படும் (பிற உதவித்தொகையுடனும் பெறலாம்).",
+      "hi": "कॉलेज, डिप्लोमा या आईटीआई पूरा होने तक हर महीने ₹1,000 सीधे छात्रा के बैंक खाते में — अन्य छात्रवृत्ति के साथ भी।",
+      "te": "కాలేజీ, డిప్లొమా లేదా ITI పూర్తయ్యే వరకు నెలకు ₹1,000 నేరుగా విద్యార్థిని బ్యాంక్ ఖాతాలో (ఇతర స్కాలర్‌షిప్‌లతో కలిపి కూడా)."
+    },
+    "required_documents": [
+      "EMIS number / Class 6–12 government school study certificate",
+      "Current college/diploma/ITI bonafide & enrollment proof",
+      "Student's active bank passbook details",
+      "Identity proof (Aadhaar for college nodal verification only)"
+    ],
+    "additional_documents": [
+      "Transfer certificate (TC) and Class 12 marksheet"
+    ],
+    "application_process": [
+      "Approach your college/ITI/polytechnic nodal officer for the Pudhumai Penn portal entry.",
+      "Verify your EMIS schooling record and active bank account details.",
+      "Track status through your institution or penkalvi.tn.gov.in."
+    ],
+    "application_url": "https://penkalvi.tn.gov.in/",
+    "source_url": "https://www.tn.gov.in/",
+    "verified_date": "2026-12-24",
+    "is_demo_sample": false
+  }
+]
