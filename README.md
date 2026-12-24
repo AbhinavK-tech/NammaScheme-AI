@@ -147,26 +147,3 @@ Browser Web Speech API works out-of-the-box for voice input/output with zero set
 *Last verified: `2026-12-24`. Always confirm updates directly on official portals.*
 
 ---
-
-## 2-Minute Hackathon Demo Script
-
-**[0:00 – 0:20] The Problem (Hook)**
-> "Imagine a farmer or first-generation college student in rural Tamil Nadu using a ₹7,000 Android phone on patchy 4G. Government portals are mostly English, packed with PDFs, and hard to trust. Meet **NammaScheme AI** — a multilingual, offline-friendly government scheme discovery assistant built for Bharat's next 100 million users."
-
-**[0:20 – 0:50] Screen 1 — Multilingual Home & Search**
-> Show the home page in English, then click **தமிழ்** (or **हिन्दी**). Search for `farmer` or tap the **Students** chip. Point out the clean high-contrast mobile layout and the **Online** badge.
-
-**[0:50 – 1:20] Screen 2 — Tanglish AI Chat + Voice + Privacy Guard**
-> Open **AI Assistant** and ask: `"Naan student, enakku scholarship irukka?"` (or tap the mic button).
-> Highlight three things judges love:
-> 1. It detects **Tanglish → தமிழ்**, searches SQLite, and responds in simple Tamil with official portal URLs.
-> 2. It gently asks for **missing information** (state/income) instead of guessing.
-> 3. Show the **Privacy Guard**: type `"My aadhaar is 1234 5678 9012"` — it immediately warns the user and refuses to send the ID to the AI!
-
-**[1:20 – 1:45] Screens 3–5 — Eligibility Check → Honest Results → Document Checklist**
-> Go to **Eligibility Check**, pick Tamil Nadu + Student + Female + Below ₹1L, and submit.
-> Show the **Potential Match** badges (never *Guaranteed*). Open **Pudhumai Penn Scheme**, tick two documents in the interactive checklist, and tap **Listen** to hear it read aloud.
-
-**[1:45 – 2:00] Offline Resilience & Close**
-> Point to **Save All Schemes Offline** and the Service Worker offline banner — previously downloaded schemes stay readable when connectivity drops, clearly marked with their cached date.
-> *"Simple, source-backed, privacy-first, and offline-ready — NammaScheme AI brings government welfare closer to every citizen."*
