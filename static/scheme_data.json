@@ -1,0 +1,14 @@
+[
+  {
+    "scheme_id": "SCHEME001",
+    "name": "Example Scheme",
+    "state": "Tamil Nadu",
+    "eligibility": [
+      "Applicant must meet the official age requirement",
+      "Applicant must meet the income requirement"
+    ],
+    "benefits": "As stated in the official scheme document",
+    "source_url": "OFFICIAL_SOURCE_URL",
+    "last_verified": "2026-12-24"
+  }
+]
