@@ -108,20 +108,6 @@ This checks:
 
 ---
 
-## Deploying to Render (Free Tier)
-
-1. Push the `nammascheme-ai` folder to a **GitHub repository** (confirm `.env` is NOT committed).
-2. Go to [render.com](https://render.com) → **New + → Web Service** → connect your repo.
-3. Use these settings:
-   - **Runtime:** Python 3
-   - **Build Command:** `pip install -r requirements.txt`
-   - **Start Command:** `gunicorn app:app`
-4. Under **Environment Variables**, add:
-   - `GEMINI_API_KEY` (your Gemini API key)
-   - `FLASK_SECRET_KEY` (any long random string)
-   - `FLASK_DEBUG` = `false`
-5. Click **Create Web Service**. After build finishes, Render gives you a live HTTPS URL (HTTPS also enables browser microphone voice input on Android phones!).
-
 ### Optional Future Integration: BHASHINI
 Browser Web Speech API works out-of-the-box for voice input/output with zero setup. If you later receive BHASHINI API credentials, store them in `.env` (`BHASHINI_USER_ID`, `BHASHINI_API_KEY`) and wire a server-side audio proxy inside `services/language_service.py`.
 
